@@ -5,3 +5,4 @@ Project assignments:
 ** wrapper for audioread to match dpwe's code
 * brian:
 ** tf_agc
+* Matt: high-level "gear-shifter" (will base on matlab, to be replaced with python as it becomes available)
