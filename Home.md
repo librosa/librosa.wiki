@@ -6,3 +6,5 @@ Project assignments:
 * brian:
 ** tf_agc, maybe mfcc
 * Matt: high-level "gear-shifter" (will base on matlab, to be replaced with python as it becomes available)
+* dawen:
+** something
