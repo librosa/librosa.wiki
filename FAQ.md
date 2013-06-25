@@ -1,0 +1,3 @@
+* I'm on OSX, and librosa's doing strange things with stereo tracks. What gives?
+
+Librosa uses [audioread](https://github.com/sampsyo/audioread) for input signals.  Audioread supports multiple backend codec libraries, including [GStreamer](http://gstreamer.freedesktop.org/modules/gst-python.html) and [PyMAD](http://spacepants.org/src/pymad/).  Having both pygst and pymad has been observed to cause difficulties, and in our experience, it is best to remove pymad and only use the pygst back-end.
