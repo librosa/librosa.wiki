@@ -1,3 +1,3 @@
 Pages:
 
-* [Publishing instructions](https://github.com/bmcfee/librosa/wiki/Publishing-instructions)
+* [Publishing instructions](https://github.com/librosa/librosa/wiki/Publishing-instructions)
