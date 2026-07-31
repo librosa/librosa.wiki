@@ -8,5 +8,5 @@ The following steps should be taken when preparing a new librosa release.
     - Build and publish the documentation site
     - Upload the package pypi (with maintainer approval)
     - Generate a new DOI through Zenodo
-5. After the Zenodo DOI has been created, run the `Update zenodo DOIs` action in the `librosa-data` repository.  This will update the version and bibtex indices automatically.
+5. After the Zenodo DOI has been created, run the [`Update zenodo DOIs` action](https://github.com/librosa/data/actions/workflows/update_dois.yml) in the `librosa-data` repository.  This will update the version and bibtex indices automatically.
 6. Finally, update the conda-forge receipt in `librosa-feedstock` repository and create a PR.
